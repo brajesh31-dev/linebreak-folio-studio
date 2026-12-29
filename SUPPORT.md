@@ -1,0 +1,2 @@
+# Support
+For a reproducible composer discrepancy, supply the study, applied measure, greedy and optimum row ends, and actual cost. For layout issues include viewport, browser and motion preference. Search existing issues first; use the issue template to report a new observation, or Discussions for an editorial question if enabled. No private records are needed. Model output is synthetic and not an actual font measurement or publication requirement. There is no guaranteed support response or service contract.
