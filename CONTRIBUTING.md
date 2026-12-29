@@ -1,0 +1,3 @@
+# Contributing
+Keep new work consistent with the original fictional abstract editorial concept. Verify source provenance and do not import an external template, font, artwork or client material. Changes to integer model bounds, cost, tie rule or history must update both the independent enumerator and actual browser fixtures.
+Run the Node tests and real browser journey before proposing changes. Include exact tested settings, viewport, motion preference and expected row endpoints. Keep native semantics and meaningful text receipts. Avoid cosmetic test weakening, overflow masking, fake success claims or filler files. No release, package registry or licensing scope is implied by this repository.
