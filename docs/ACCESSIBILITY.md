@@ -1,0 +1,4 @@
+# Accessibility design and verification
+The pages use language, unique headings, semantic header/nav/main/footer and a keyboard-visible skip link. Native buttons, select and range expose real platform keyboard semantics. Draft changes announce status; the applied numerical receipts and row text remain readable without interpreting color. Decorative token strips are aria-hidden, with explicit row indices, used and spare values beside them.
+Focus receives a distinct blue outline. Motion is limited to CSS scrolling, with a reduced-motion rule. At 720px the comparison, controls, and artwork stack; at 380px the gallery also stacks. No horizontal document clipping is used to conceal overflow.
+Hosted fixtures exercise real keyboard and touch-capable contexts across four widths and two motion preferences. These checks do not constitute complete accessibility conformance; additional manual assistive technology review is recommended before reuse.
